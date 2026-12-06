@@ -383,8 +383,9 @@
 {"date": "2026-12-03", "ticker": "AMD", "grade": "유지관찰", "bases": ["price_decline", "news_other"], "score": 1.01, "baseline_close": 490.43, "1day": "적중", "1day_pct": -8.01, "1week": "대기중", "2week": "대기중"}
 {"date": "2026-12-03", "ticker": "AMZN", "grade": "유지관찰", "bases": ["news_earnings_guidance", "news_other"], "score": 0.6783, "baseline_close": 258.78, "1day": "과잉감지", "1day_pct": -1.65, "1week": "대기중", "2week": "대기중"}
 {"date": "2026-12-03", "ticker": "ORCL", "grade": "유지관찰", "bases": ["price_decline", "news_other"], "score": 1.01, "baseline_close": 107.69, "1day": "적중", "1day_pct": -9.44, "1week": "대기중", "2week": "대기중"}
-{"date": "2026-12-04", "ticker": "MSFT", "grade": "매도", "bases": ["price_decline_strong", "news_earnings_guidance", "news_other", "news_regulatory_legal_political"], "score": null, "baseline_close": 450.0, "1day": "대기중", "1week": "대기중", "2week": "대기중"}
+{"date": "2026-12-04", "ticker": "MSFT", "grade": "매도", "bases": ["price_decline_strong", "news_other", "news_regulatory_legal_political"], "score": null, "baseline_close": 450.0, "1day": "대기중", "1week": "대기중", "2week": "대기중"}
 {"date": "2026-12-04", "ticker": "PEP", "grade": "유지관찰", "bases": ["news_earnings_guidance", "news_other"], "score": 0.6783, "baseline_close": 138.17, "1day": "대기중", "1week": "대기중", "2week": "대기중"}
 {"date": "2026-12-04", "ticker": "AMD", "grade": "매도", "bases": ["price_decline", "news_earnings_guidance", "news_other"], "score": null, "baseline_close": 451.14, "1day": "대기중", "1week": "대기중", "2week": "대기중"}
 {"date": "2026-12-04", "ticker": "AMZN", "grade": "유지관찰", "bases": ["news_earnings_guidance", "news_other"], "score": 0.6783, "baseline_close": 254.52, "1day": "대기중", "1week": "대기중", "2week": "대기중"}
 {"date": "2026-12-04", "ticker": "ORCL", "grade": "매도", "bases": ["price_decline_strong", "news_earnings_guidance", "news_other"], "score": null, "baseline_close": 97.52, "1day": "대기중", "1week": "대기중", "2week": "대기중"}
+{"date": "2026-12-04", "ticker": "GOOGL", "grade": "유지관찰", "bases": ["news_earnings_guidance"], "score": 0.4783, "baseline_close": 285.39, "1day": "대기중", "1week": "대기중", "2week": "대기중"}
