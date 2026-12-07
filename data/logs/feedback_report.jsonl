@@ -387,5 +387,7 @@
 {"date": "2026-12-04", "ticker": "PEP", "grade": "유지관찰", "bases": ["news_earnings_guidance", "news_other"], "score": 0.6783, "baseline_close": 138.17, "1day": "대기중", "1week": "대기중", "2week": "대기중"}
 {"date": "2026-12-04", "ticker": "AMD", "grade": "매도", "bases": ["price_decline", "news_earnings_guidance", "news_other"], "score": null, "baseline_close": 451.14, "1day": "대기중", "1week": "대기중", "2week": "대기중"}
 {"date": "2026-12-04", "ticker": "AMZN", "grade": "유지관찰", "bases": ["news_earnings_guidance", "news_other"], "score": 0.6783, "baseline_close": 254.52, "1day": "대기중", "1week": "대기중", "2week": "대기중"}
-{"date": "2026-12-04", "ticker": "ORCL", "grade": "매도", "bases": ["price_decline_strong", "news_earnings_guidance", "news_other"], "score": null, "baseline_close": 97.52, "1day": "대기중", "1week": "대기중", "2week": "대기중"}
-{"date": "2026-12-04", "ticker": "GOOGL", "grade": "유지관찰", "bases": ["news_earnings_guidance"], "score": 0.4783, "baseline_close": 285.39, "1day": "대기중", "1week": "대기중", "2week": "대기중"}
+{"date": "2026-12-04", "ticker": "ORCL", "grade": "비중축소", "bases": ["price_decline_strong", "news_other"], "score": 2.18, "baseline_close": 97.52, "1day": "대기중", "1week": "대기중", "2week": "대기중"}
+{"date": "2026-12-04", "ticker": "GOOGL", "grade": "유지관찰", "bases": ["news_earnings_guidance", "news_other"], "score": 0.6783, "baseline_close": 285.39, "1day": "대기중", "1week": "대기중", "2week": "대기중"}
+{"date": "2026-12-04", "ticker": "COST", "grade": "유지관찰", "bases": ["news_earnings_guidance"], "score": 0.4783, "baseline_close": 1105.04, "1day": "대기중", "1week": "대기중", "2week": "대기중"}
+{"date": "2026-12-04", "ticker": "TSLA", "grade": "유지관찰", "bases": ["news_other"], "score": 0.2, "baseline_close": 410.65, "1day": "대기중", "1week": "대기중", "2week": "대기중"}
