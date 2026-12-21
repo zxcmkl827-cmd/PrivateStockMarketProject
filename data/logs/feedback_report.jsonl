@@ -451,5 +451,5 @@
 {"date": "2026-12-18", "ticker": "COST", "grade": "매도", "bases": ["price_decline", "news_earnings_guidance", "news_other"], "score": null, "baseline_close": 1041.02, "1day": "대기중", "1week": "대기중", "2week": "대기중"}
 {"date": "2026-12-18", "ticker": "AMD", "grade": "유지관찰", "bases": ["news_other"], "score": 0.2, "baseline_close": 512.84, "1day": "대기중", "1week": "대기중", "2week": "대기중"}
 {"date": "2026-12-18", "ticker": "MSFT", "grade": "유지관찰", "bases": ["news_other"], "score": 0.2, "baseline_close": 452.15, "1day": "대기중", "1week": "대기중", "2week": "대기중"}
-{"date": "2026-12-18", "ticker": "PEP", "grade": "유지관찰", "bases": ["news_earnings_guidance"], "score": 0.4305, "baseline_close": 139.37, "1day": "대기중", "1week": "대기중", "2week": "대기중"}
+{"date": "2026-12-18", "ticker": "PEP", "grade": "유지관찰", "bases": ["news_other"], "score": 0.2, "baseline_close": 139.37, "1day": "대기중", "1week": "대기중", "2week": "대기중"}
 {"date": "2026-12-18", "ticker": "ORCL", "grade": "유지관찰", "bases": ["news_earnings_guidance"], "score": 0.4305, "baseline_close": 120.46, "1day": "대기중", "1week": "대기중", "2week": "대기중"}
