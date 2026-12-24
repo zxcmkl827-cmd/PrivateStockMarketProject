@@ -24,3 +24,4 @@
 {"date": "2026-12-02", "changes": [{"basis": "news_earnings_guidance", "old_weight": 0.5315, "new_weight": 0.4783, "hit_rate": 0.274, "sample_size": 73}]}
 {"date": "2026-12-08", "changes": [{"basis": "price_decline_strong", "old_weight": 1.98, "new_weight": 2.178, "hit_rate": 0.622, "sample_size": 37}]}
 {"date": "2026-12-15", "changes": [{"basis": "news_earnings_guidance", "old_weight": 0.4783, "new_weight": 0.4305, "hit_rate": 0.31, "sample_size": 84}]}
+{"date": "2026-12-24", "changes": [{"basis": "price_decline", "old_weight": 0.81, "new_weight": 0.729, "hit_rate": 0.378, "sample_size": 37}]}
