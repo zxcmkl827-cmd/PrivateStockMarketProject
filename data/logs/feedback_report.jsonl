@@ -475,3 +475,4 @@
 {"date": "2026-12-24", "ticker": "AMZN", "grade": "유지관찰", "bases": ["news_regulatory_legal_political"], "score": 0.81, "baseline_close": 274.21, "1day": "대기중", "1week": "대기중", "2week": "대기중"}
 {"date": "2026-12-24", "ticker": "ORCL", "grade": "유지관찰", "bases": ["news_other"], "score": 0.2, "baseline_close": 120.04, "1day": "대기중", "1week": "대기중", "2week": "대기중"}
 {"date": "2026-12-24", "ticker": "PEP", "grade": "유지관찰", "bases": ["news_other"], "score": 0.2, "baseline_close": 141.93, "1day": "대기중", "1week": "대기중", "2week": "대기중"}
+{"date": "2026-12-24", "ticker": "TSLA", "grade": "유지관찰", "bases": ["news_other"], "score": 0.2, "baseline_close": 393.52, "1day": "대기중", "1week": "대기중", "2week": "대기중"}
