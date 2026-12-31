@@ -26,3 +26,4 @@
 {"date": "2026-12-15", "changes": [{"basis": "news_earnings_guidance", "old_weight": 0.4783, "new_weight": 0.4305, "hit_rate": 0.31, "sample_size": 84}]}
 {"date": "2026-12-24", "changes": [{"basis": "price_decline", "old_weight": 0.81, "new_weight": 0.729, "hit_rate": 0.378, "sample_size": 37}]}
 {"date": "2026-12-30", "changes": [{"basis": "news_earnings_guidance", "old_weight": 0.4305, "new_weight": 0.3875, "hit_rate": 0.266, "sample_size": 94}]}
+{"date": "2026-12-31", "changes": [{"basis": "news_regulatory_legal_political", "old_weight": 0.81, "new_weight": 0.729, "hit_rate": 0.267, "sample_size": 30}]}
